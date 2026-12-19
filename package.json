@@ -1,0 +1,16 @@
+{
+  "name":"pi-source-guide","version":"1.0.0","type":"module","private":true,
+  "scripts":{
+    "dev":"vite --host 127.0.0.1 --port 5173 --strictPort",
+    "snapshot":"node scripts/snapshot.mjs",
+    "engine":"node scripts/engine.mjs",
+    "reader":"node --experimental-strip-types scripts/reader.mjs",
+    "check":"node scripts/snapshot.mjs --check && tsc --noEmit",
+    "build":"tsc --noEmit && vite build && node scripts/portable.mjs",
+    "test":"node --experimental-strip-types --test scripts/verify.mjs",
+    "test:ui":"node scripts/ui.mjs",
+    "preview":"vite preview --host 127.0.0.1"
+  },
+  "dependencies":{"react":"19.2.8","react-dom":"19.2.8","lucide-react":"1.41.0","highlight.js":"11.11.1"},
+  "devDependencies":{"vite":"6.4.3","typescript":"5.9.3","@types/react":"19.2.18","@types/react-dom":"19.2.7","playwright-core":"1.63.0"}
+}

@@ -1,0 +1,32 @@
+{
+ "commit":"b807b284b354aaff3b7a8b618d44007cc74d7a50",
+ "repo":"https://github.com/earendil-works/pi",
+ "files":{
+ "mcp":"coding-agent/src/extensions/mcp/index.ts",
+ "main":"coding-agent/src/main.ts",
+ "print":"coding-agent/src/modes/print-mode.ts",
+ "sdk":"coding-agent/src/core/sdk.ts",
+ "session":"coding-agent/src/core/agent-session.ts",
+ "agent":"agent/src/agent.ts",
+ "loop":"agent/src/agent-loop.ts",
+ "types":"agent/src/types.ts",
+ "test":"agent/test/agent-loop.test.ts",
+ "message":"ai/src/types.ts",
+ "models":"ai/src/models.ts",
+ "transcript":"ai/src/utils/transcript.ts",
+ "stream":"ai/src/utils/event-stream.ts",
+ "validate":"ai/src/utils/validation.ts",
+ "prompt":"coding-agent/src/core/system-prompt.ts",
+ "read":"coding-agent/src/core/tools/read.ts",
+ "fileQueue":"coding-agent/src/core/tools/file-mutation-queue.ts",
+ "tree":"coding-agent/src/core/session-manager.ts",
+ "compact":"coding-agent/src/core/compaction/compaction.ts",
+ "skills":"coding-agent/src/core/skills.ts",
+ "extension":"coding-agent/src/core/extensions/runner.ts",
+ "tui":"tui/src/tui.ts",
+ "screen":"tui/src/tui-main-screen.ts",
+ "rpc":"coding-agent/src/modes/rpc/rpc-mode.ts",
+ "memory":"durable/src/storage/memory.ts",
+ "durable":"durable/src/session/session.ts"
+ }
+}
