@@ -2,7 +2,7 @@
 
 **[打开在线读本](https://workgo1.github.io/pi-guide/)**　·　[搭建一个 Harness](https://workgo1.github.io/pi-guide/#/harness)　·　[原书对读](https://workgo1.github.io/pi-guide/#/book)　·　[运行实验](https://workgo1.github.io/pi-guide/#/practice)　·　[下载交互版](https://github.com/WorkGo1/pi-guide/releases/latest/download/pi-guide.html)
 
-网站公开可读。登录有权限的 GitHub 账号后，也可以在[仓库中逐节阅读](reader/README.md)、查看[实践记录](reader/experiments.md)或下载单文件版。书签、笔记和阅读进度保存在各自浏览器的本地存储中。
+网站和仓库均可公开访问。也可以在[仓库中逐节阅读](reader/README.md)、查看[实践记录](reader/experiments.md)或下载单文件版。书签、笔记和阅读进度保存在各自浏览器的本地存储中。
 
 从一次版本号更新读懂 Agent Harness。六章、24 节正文与李博杰[《深入理解 AI Agent：设计原理与工程实践》中文 3.0 版](https://github.com/bojieli/ai-agent-book/tree/2531d2b58129fb6d625ddcb6f924e068b8fcd076)对读。正文使用 [Pi 的 b807b284 提交](https://github.com/earendil-works/pi/tree/b807b284b354aaff3b7a8b618d44007cc74d7a50)。原书的十章都列有阅读入口，本读本侧重运行时工程，后训练、长期记忆和多 Agent 的材料用作边界对照。
 
@@ -35,7 +35,7 @@ npm.cmd run build
 
 ## 维护课程
 
-网站发布在 `WorkGo1/WorkGo1.github.io` 的 `main` 分支、独立的 `pi-guide/` 目录。当前为手动发布。更新时将本仓库构建后的 `dist/index.html`、`pi.svg`、`valley.png` 和 `assets/`、`source/`、`examples/` 放到该目录，保留站点其余文件。若从 Hexo 重新生成整站，注意保留读本目录。本仓库、源码和私有发行版仍在 `WorkGo1/pi-guide`。
+网站由 `WorkGo1/pi-guide` 的 GitHub Pages 独立发布。推送到 `main` 后，[发布工作流](https://github.com/WorkGo1/pi-guide/actions/workflows/pages.yml) 自动运行测试、构建读本，并部署 `dist/`。可在[线上版本记录](https://workgo1.github.io/pi-guide/revision.txt)核对当前发布的仓库和提交。更新读本无需改动博客仓库。
 
 - 修改正文后运行 `npm.cmd run reader`，同步 `reader/` 中的 GitHub 阅读版。
 

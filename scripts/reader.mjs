@@ -1,4 +1,4 @@
-// Render the same lesson data as private, GitHub-native reading pages.
+// Render the same lesson data as GitHub-native reading pages.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import { parts, unit, num, lessons, source, link, no, routes } from '../src/book.ts'
